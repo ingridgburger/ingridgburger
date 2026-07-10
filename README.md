@@ -28,7 +28,7 @@ Good design shouldn't sacrifice usability, and good code shouldn't sacrifice aes
 
 - Studying UX/UI Design + Computer Science at Drexel University
 - Building accessible, responsive React/TypeScript applications
-- Designing and developing for [SPELL Magazine](https://your-spell-magazine-url.com), a student-led Philadelphia arts publication, as UX Designer & Co-Creative Director
+- Designing and developing for [SPELL Magazine](https://spellmag.com), a student-led Philadelphia arts publication, as UX Designer & Co-Creative Director
 - Always exploring new creative outlets and ways to blend art with systems thinking
 
 ---
