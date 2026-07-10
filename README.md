@@ -1,12 +1,8 @@
 <p align="center">
-  <img alt="Ingrid Burger — UX/UI Designer & Front-end Developer" src="./banner.svg" width="700">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./header-light.svg">
     <source media="(prefers-color-scheme: light)" srcset="./header-dark.svg">
-    <img alt="Ingrid Burger header" src="./header-dark.svg" width="700">
+    <img alt="Ingrid Burger - UX/UI Designer & Front-end Developer" src="./header-dark.svg" width="700">
   </picture>
 </p>
 
@@ -14,10 +10,6 @@
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://YOUR-PORTFOLIO-URL.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white"/></a>
   <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <img src="./projects.gif" alt="SPELL Magazine site preview" width="700">
 </p>
 
 ---
