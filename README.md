@@ -20,7 +20,7 @@ I'm a UX/UI Design student with a Computer Science minor at Drexel University, c
 
 I do my best work at the intersection of design and development: taking something from a Figma file to a fully built product, thinking through the structure, the styling, and how it actually feels to use. A strong grip on both design tools and modern dev stacks means I can design things that are ready to be built, and then build them.
 
-Intuitive, responsive, and smooth experience are non-negotiables for me. Good design shouldn't sacrifice usability, and good code shouldn't sacrifice aesthetics. My goal is to be a designer-developer who builds inclusive, well-crafted products from concept to implementation.
+Good design shouldn't sacrifice usability, and good code shouldn't sacrifice aesthetics. My goal is to be a designer-developer who builds inclusive, well-crafted products from concept to implementation.
 
 ---
 
